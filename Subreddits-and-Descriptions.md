@@ -170,7 +170,7 @@ https://www.reddit.com/r/Shopping/top/
 
 ### `/r/travel`
 여행: 여행과 관련한 모든 것
-`LINKMOSTLY`
+`SOMETHINGELSE`
 
 ### `/r/videos`
 동영상: 재미있는 동영상을 나누어요
