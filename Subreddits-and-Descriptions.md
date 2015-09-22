@@ -1,5 +1,5 @@
-- `LINKONLY`: 링크만 허용. 주로 소식을 전하는 게시판에 적합. 이런 게시판은 주로 큐레이션 용도를 목적으로 한다.
-- `LINKMOSTLY`: `LINKONLY`와 유사하나 간혹 대화를 허용.
+- `LINKONLY`: 링크만 허용. 주로 소식을 전하는 게시판에 적합. 이런 게시판은 주로 큐레이션 용도를 목적으로 한다. `LINKMOSTLY` 대신 `LINKONLY`를 선택하는 서비스는 주로 두가지 특징을 가진다. 굳이 대화를 시도할 필요가 없이 정보의 공유만으로도 충분하거나 대화를 허용했을 경우 파국으로 치닫거나. 
+- `LINKMOSTLY`: `LINKONLY`와 유사하나 간혹 대화 혹은 메가 쓰레드를 통한 정리 등을 허용.
 - `SOMETHINGELSE`: 대화를 권장하는 등 큐레이션만이 아닌 커뮤니티로서의 게시판을 추구한다.
 - `TEXTONLY`: 질의응답, 대화 등을 목표로 하는 게시판에 적합.
 
@@ -26,11 +26,12 @@
 
 ### `/r/buyandsell`
 장터: 사고 팔아요
-`TBD`
+`SOMETHINGELSE`
 
-개인정보 직접 올리기 금지. 오직 체계를 갖추고 중고거래하는 곳에 올린 글에 대한 링크만?
+걍 중고나라가 목표.
+~~개인정보 직접 올리기 금지. 오직 체계를 갖추고 중고거래하는 곳에 올린 글에 대한 링크만?~~
 
-사고파는 링크를 올리는 것 보다는 그것에 대한 메타, 즉 정보를 공유하는 것도 괜찮아 보인다. 할인이 시작되었다거나 좋은 물건이 나왔다거나. 그럼 쇼핑과 중복되네...
+~~사고파는 링크를 올리는 것 보다는 그것에 대한 메타, 즉 정보를 공유하는 것도 괜찮아 보인다. 할인이 시작되었다거나 좋은 물건이 나왔다거나. 그럼 쇼핑과 중복되네...~~
 
 https://www.reddit.com/r/Flipping/top/ 에서 말하길 This isn't a marketplace (/r/RedditBay) nor is it "look what i saw!" (/r/ThriftStoreHauls). 일단 Flipping와 ThriftStoreHauls를 비교해서 판단하자. 봐도 잘 모르겠다.
 
@@ -41,12 +42,12 @@ https://www.reddit.com/r/Flipping/top/ 에서 말하길 This isn't a marketplace
 좋은 정보위주의 링크를 장려. 특이하게도 https://www.reddit.com/r/cars/top/ 에서는 바로 링크 거는거 보다 한마디 코멘트하고 링크 거는 경향이 보인다. No direct image/imgur links. ALL SUBMISSIONS MUST BE GIVEN CONTEXTIN A SELF POST. 그래서 imgur로 링크 걸때 글을 포스트해서 건다.
 
 ### `/r/celebs`
-여배우: 아름다운 여배우 사진
+유명인사진: 멋진 유명인 사진
 `LINKONLY`
 
 ### `/r/entertainment`
 연예계: 연예계 소식 같이해요
-`LINKMOSTLY`
+`LINKONLY`
 
 레딧은 리포팅 포스트를 허용하는데 우리는 걍 `LINKONLY`로 가는 것이 어떨지?
 
@@ -63,7 +64,7 @@ https://www.reddit.com/r/Flipping/top/ 에서 말하길 This isn't a marketplace
 
 ### `/r/food`
 음식: 음식과 관련한 모든 것
-`TBD`
+`LINKONLY`
 
 레딧은 텍스트를 허용하지만 대부분 뻔히 인스타그램 링크인데 우리는 걍 링크온리로 갈까?
 
@@ -74,33 +75,30 @@ https://www.reddit.com/r/Flipping/top/ 에서 말하길 This isn't a marketplace
 
 ### `/r/funny`
 재미: 당신을 활짝 웃게하는 모든 것
-`LINKMOSTLY`
+`SOMETHINGELSE`
 
 레딧은 유러러스 링크와 코미칼 텍스트를 같이 지원한다. 우리도?
-fashion
+
 ### `/r/gadgets`
 가젯: 가젯과 관련한 모든 것
-`LINKMOSTLY`
+`LINKONLY`
 
-레딧에서는 이것도 `car`처럼 바로 이미지, 비디오에 바로 링크하지말고 텍스트포스트를 통해 대화시작점을 제시하라고 권한다. 대화는 커뮤니티의 중요한 자산이다!
+레딧에서는 이것도 `car`처럼 바로 이미지, 비디오에 바로 링크하지말고 텍스트포스트를 통해 대화시작점을 제시하라고 권한다. 우리는 소식이 아닌 사용기등도 허용하되 링크만 올리자.
 
 - https://www.reddit.com/r/gadgets
 - No direct image or video links. If you wish to submit an image or video, do so in a selfpost and include a conversation starter.
 
 ### `/r/gaming`
 게임: 게임과 관련한 모든 것
-`LINKMOSTLY`
+`LINKONLY`
+
+역시 이것도 소식 이외에 다양하게 올리는 것을 허용하지만 대신 링크만.
 
 - https://www.reddit.com/r/gaming
 
 ### `/r/gifs`
-움짤: 재미있는 움짤 나누어요
+움짤: 재미있는 움짤 같이 나누어요
 `LINKONLY`
-
-### `/r/hellkorea`
-헬조선: 헬조선헬조선핼조선
-
-어건 빼자. 걍 `wtf`으로 하다가 생기면 하던지.
 
 ### `/r/hobby`
 취미: 취미와 관련한 모든 것
@@ -110,69 +108,77 @@ fashion
 
 ### `/r/movies`
 영화: 과 관련한 모든 것
-`LINKMOSTLY`
+`SOMETHINGELSE`
 
 ### `/r/multihub`
-: 과 관련한 모든 것
-`LINKMOSTLY`
 
 ### `/r/music`
-: 과 관련한 모든 것
+음악: 멋진 음악 공유해요
 `LINKMOSTLY`
 
 ### `/r/mystory`
-: 과 관련한 모든 것
-`LINKMOSTLY`
+체험: 재미있는 체험사연을 같이해요
+`LINKONLY`
 
 ### `/r/newboards`
-: 과 관련한 모든 것
+새로운게시판: 새로운 게시판 탄생을 알립니다
 `LINKMOSTLY`
 
 ### `/r/news`
-: 과 관련한 모든 것
-`LINKMOSTLY`
+새소식: 세상의 모든 소식
+`LINKONLY`
 
 ### `/r/pics`
-: 과 관련한 모든 것
-`LINKMOSTLY`
+이미지: 같이 나누고 싶은 사진과 이미지
+`LINKONLY`
 
 ### `/r/politics`
-: 과 관련한 모든 것
-`LINKMOSTLY`
+정치: 정치 관련 소식
+`LINKONLY`
 
 ### `/r/shopping`
-: 과 관련한 모든 것
-`LINKMOSTLY`
+쇼핑: 쇼핑과 관련한 모든 것
+`TEXTONLY`
+
+멋진 상품 진열대를 피하려면 레딧처럼 텍스트 포스트 기반으로 가는 것이 나아보인다.
+
+https://www.reddit.com/r/Shopping/top/
 
 ### `/r/society`
-: 과 관련한 모든 것
+사회: 사회 관련 소식, 그리고 세상사는 이야기
 `LINKMOSTLY`
+
+세상사는 이야기 때문에 대화시도를 막지 않았다.
 
 ### `/r/sports`
-: 과 관련한 모든 것
+스포츠: 스포츠와 관련한 모든 것
 `LINKMOSTLY`
+
+소식도 소식이지만 대화를 포기하는 것은 좋은 선택이 아닌 것 같다.
 
 ### `/r/stocks`
-: 과 관련한 모든 것
-`LINKMOSTLY`
+주식: 주식과 관련한 모든 것
+`SOMETHINGELSE`
 
 ### `/r/technology`
-: 과 관련한 모든 것
-`LINKMOSTLY`
+과학기술: 과학기술 관련 소식을 나누어요
+`LINKONLY`
 
 ### `/r/television`
-: 과 관련한 모든 것
-`LINKMOSTLY`
+티비: 티비 프로그램과 관련한 모든 것
+`TEXTONLY`
 
 ### `/r/travel`
-: 과 관련한 모든 것
+여행: 여행과 관련한 모든 것
 `LINKMOSTLY`
 
 ### `/r/videos`
-: 과 관련한 모든 것
-`LINKMOSTLY`
+동영상: 재미있는 동영상을 나누어요
+`LINKONLY`
 
 ### `/r/wtf`
+뭐이런: 욕나오는 상황
+`LINKONLY`
 
 ## joybro
 ### `/r/judysdev`
@@ -182,12 +188,12 @@ fashion
 
 ## 9beach
 ### `/r/business`
-: 과 관련한 모든 것
-`LINKMOSTLY`
+비지니스: 경영, 비지니스와 관련한 모든 것
+`LINKONLY`
 
 ### `/r/sceptics`
-: 과 관련한 모든 것
-`LINKMOSTLY`
+스켑틱스: 미신과 주술에 맞서
+`SOMETHINGELSE`
 
 
 ## 일차적 제안의 근거 및 논의점
