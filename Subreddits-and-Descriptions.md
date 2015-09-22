@@ -20,7 +20,9 @@
 `SOMETHINGELSE`
 
 디스커션을 장려하며 특별한 방향성 보다는 비매너를 배격하는 식의 운영.
-In summary, this forum encourages thoughtful discussion in a civil manner. As a default we have our own great discussions but we are also a hub to lead you to other niche book forums, so please check out the sidebar for related subreddits and multireddits. 
+
+- https://www.reddit.com/r/books
+- In summary, this forum encourages thoughtful discussion in a civil manner. As a default we have our own great discussions but we are also a hub to lead you to other niche book forums, so please check out the sidebar for related subreddits and multireddits. 
 
 ### `/r/buyandsell`
 장터: 사고 팔아요
@@ -53,6 +55,8 @@ https://www.reddit.com/r/Flipping/top/ 에서 말하길 This isn't a marketplace
 `LINKONLY`
 
 레딧은 링크만 허용한다.
+
+- https://www.reddit.com/r/fashion
 - Pretty self explanatory. Let's talk fashion and style... or in some cases, the lack thereof.
 - Please don't link to online stores, fundraisers, or surveys! That's so spammy. It will also get you banned. Blogspam isn't cool either.
 - Image-only submissions will be removed.Give them a try in one of the following subreddits:
@@ -62,6 +66,8 @@ https://www.reddit.com/r/Flipping/top/ 에서 말하길 This isn't a marketplace
 `TBD`
 
 레딧은 텍스트를 허용하지만 대부분 뻔히 인스타그램 링크인데 우리는 걍 링크온리로 갈까?
+
+- https://www.reddit.com/r/food
 - Be nice to each other.
 - Only food-related posts are allowed.
 - No overt blogspamming
@@ -71,17 +77,21 @@ https://www.reddit.com/r/Flipping/top/ 에서 말하길 This isn't a marketplace
 `LINKMOSTLY`
 
 레딧은 유러러스 링크와 코미칼 텍스트를 같이 지원한다. 우리도?
-
+fashion
 ### `/r/gadgets`
 가젯: 가젯과 관련한 모든 것
 `LINKMOSTLY`
 
 레딧에서는 이것도 `car`처럼 바로 이미지, 비디오에 바로 링크하지말고 텍스트포스트를 통해 대화시작점을 제시하라고 권한다. 대화는 커뮤니티의 중요한 자산이다!
+
+- https://www.reddit.com/r/gadgets
 - No direct image or video links. If you wish to submit an image or video, do so in a selfpost and include a conversation starter.
 
 ### `/r/gaming`
 게임: 게임과 관련한 모든 것
 `LINKMOSTLY`
+
+- https://www.reddit.com/r/gaming
 
 ### `/r/gifs`
 움짤: 재미있는 움짤 나누어요
