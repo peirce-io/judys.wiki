@@ -1,7 +1,5 @@
-- `LINKONLY`: 링크만 허용. 주로 소식을 전하는 게시판에 적합. 이런 게시판은 주로 큐레이션 용도를 목적으로 한다. 
-- `LINKMOSTLY`: `LINKONLY`와 유사하나 간혹 대화를 허용.
-- `SOMETHINGELSE`: 대화를 권장하는 등 큐레이션만이 아닌 커뮤니티로서의 게시판을 추구한다. 
-- `TEXTONLY`: 질의응답, 대화 등을 목표로 하는 게시판에 적합
+## We
+`LINKONLY`, `LINKMOSTLY`, `SOMETHINGELSE`, `TEXTONLY`, `TBD`
 
 ### `/r/announcements`
 공지: 주디스 관리자로부터의 공지
@@ -19,48 +17,73 @@
 책: 책과 관련한 모든 것
 `SOMETHINGELSE`
 
-
+디스커션을 장려하며 특별한 방향성 보다는 비매너를 배격하는 식의 운영.
+In summary, this forum encourages thoughtful discussion in a civil manner. As a default we have our own great discussions but we are also a hub to lead you to other niche book forums, so please check out the sidebar for related subreddits and multireddits. 
 
 ### `/r/buyandsell`
 장터: 사고 팔아요
-`LINKONLY`
+`TBD`
 
-개인정보 직접 올리기 금지. 오직 체계를 갖추고 중고거래하는 곳에 올린 글에 대한 링크만.
+개인정보 직접 올리기 금지. 오직 체계를 갖추고 중고거래하는 곳에 올린 글에 대한 링크만?
+
+사고파는 링크를 올리는 것 보다는 그것에 대한 메타, 즉 정보를 공유하는 것도 괜찮아 보인다. 할인이 시작되었다거나 좋은 물건이 나왔다거나. 그럼 쇼핑과 중복되네...
+
+https://www.reddit.com/r/Flipping/top/ 에서 말하길 This isn't a marketplace (/r/RedditBay) nor is it "look what i saw!" (/r/ThriftStoreHauls). 일단 Flipping와 ThriftStoreHauls를 비교해서 판단하자. 봐도 잘 모르겠다.
+
 ### `/r/cars`
-자동차: 차와 관련된 모든 것
+자동차: 자동차 소식 같이해요
 `LINKMOSTLY`
+
+좋은 정보위주의 링크를 장려. 특이하게도 https://www.reddit.com/r/cars/top/ 에서는 바로 링크 거는거 보다 한마디 코멘트하고 링크 거는 경향이 보인다. No direct image/imgur links. ALL SUBMISSIONS MUST BE GIVEN CONTEXTIN A SELF POST. 그래서 imgur로 링크 걸때 글을 포스트해서 건다.
 
 ### `/r/celebs`
 여배우: 아름다운 여배우 사진
 `LINKONLY`
 
 ### `/r/entertainment`
-연예계: 연예계에 관한 모든 것
+연예계: 연예계 소식 같이해요.
 `LINKMOSTLY`
 
-### `/r/buyandsell`
-장터: 사고 팔아요
-`LINKONLY`
-
-자체적인 정화 정책을 어느정도 갖춘 싸이트에 올린 매매 정보에 대한 링크만 허용.
+레딧은 리포팅 포스트를 허용하는데 우리는 걍 `LINKONLY`로 가는 것이 어떨지?
 
 ### `/r/fashion`
 패션: 패션과 관련한 모든 것
-`LINKMOSTLY`
+`LINKONLY`
 
-스토어에 대한 링크 금지.
+레딧은 링크만 허용한다.
+Pretty self explanatory. Let's talk fashion and style... or in some cases, the lack thereof.
+
+Please don't link to online stores, fundraisers, or surveys! That's so spammy. It will also get you banned. Blogspam isn't cool either.
+
+Image-only submissions will be removed.Give them a try in one of the following subreddits:
+
 
 ### `/r/food`
 음식: 음식과 관련한 모든 것
-`LINKMOSTLY`
+`TBD`
+
+레딧은 텍스트를 허용하지만 대부분 뻔히 인스타그램 링크인데 우리는 걍 링크온리로 갈까?
+Be nice to each other.
+
+Only food-related posts are allowed.
+
+No overt blogspamming
+
 
 ### `/r/funny`
-재미: 당신을 미소짓고 웃게하는 것
+재미: 당신을 활짝 웃게하는 모든 것
 `LINKMOSTLY`
+
+레딧은 유러러스 링크와 코미칼 텍스트를 같이 지원한다. 우리도.
 
 ### `/r/gadgets`
 가젯: 가젯과 관련한 모든 것
 `LINKMOSTLY`
+
+레딧에서는 이것도 카처럼 바로 이미지, 비디오에 바로 링크하지말고 텍스트포스트를 통해 대화시작점을 달라고 권한다. 대화는 커뮤니티의 중요한 자산이다!
+
+No direct image or video links. If you wish to submit an image or video, do so in a selfpost and include a conversation starter.
+
 
 ### `/r/gaming`
 게임: 게임과 관련한 모든 것
@@ -72,7 +95,8 @@
 
 ### `/r/hellkorea`
 헬조선: 헬조선헬조선핼조선
-`LINKMOSTLY`
+
+어건 빼자. 걍 `wtf`으로 하다가 생기면 하던지.
 
 ### `/r/hobby`
 취미: 취미와 관련한 모든 것
