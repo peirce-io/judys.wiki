@@ -1,5 +1,7 @@
-## We
-`LINKONLY`, `LINKMOSTLY`, `SOMETHINGELSE`, `TEXTONLY`, `TBD`
+- `LINKONLY`: 링크만 허용. 주로 소식을 전하는 게시판에 적합. 이런 게시판은 주로 큐레이션 용도를 목적으로 한다. 		+## We
+- `LINKMOSTLY`: `LINKONLY`와 유사하나 간혹 대화를 허용.
+- `SOMETHINGELSE`: 대화를 권장하는 등 큐레이션만이 아닌 커뮤니티로서의 게시판을 추구한다. 		
+- `TEXTONLY`: 질의응답, 대화 등을 목표로 하는 게시판에 적합.
 
 ### `/r/announcements`
 공지: 주디스 관리자로부터의 공지
