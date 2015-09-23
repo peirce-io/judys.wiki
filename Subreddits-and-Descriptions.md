@@ -1,9 +1,11 @@
+## 분류체계
+
 - `LINKONLY`: 링크만 허용. 주로 소식을 전하는 게시판에 적합. 이런 게시판은 주로 소셜 큐레이션을 목적으로 한다. `DISCUSSION_ALLOWED` 대신 `LINKONLY`를 선택하는 서비스는 주로 다음의 특징을 가진다. 웹페이지 링크에 대한 공유만으로도 충분히 게시판 본연의 의미를 가지거나, 대화를 허용했을 경우 파국으로 치닫을 우려가 있거나.
 - `DISCUSSION_ALLOWED`: `LINKONLY`와 유사하나 간혹 대화 혹은 메가 쓰레드를 통한 정리 수준만 허용.
 - `DISCUSSION_ENCOURAGED`: 웹페이지 링크에 대한 큐레이션만이 아니라, 대화를 권장하는 등 '커뮤니티로서의 게시판'을 추구한다.
 - `TEXTONLY`: 질의응답, 대화 등을 목표로 하는 게시판에 적합하다. 특히 질의응답만을 목적으로하거나 정보를 공유하더라도 반드시 대화를 전제로한 의사표현을 강제하고 싶을 때는 `DISCUSSION_ENCOURAGED` 보다는 `TEXTONLY`를 고려할 수 있다. 즉 유용한 링크에대한 공유가 해당 게시판의 일차 목표가 아님을 명시적으로 밝히고 싶을 때 적합하다.
 
-## 일차적 제안의 근거 및 논의점
+## 분류의 근거 및 논의점
 
 - 가령 음악 게시판에 스트리밍 링크를 중심으로 운영하고 싶은데 가끔씩은 좋은 글 포스트를 허용하고 싶다고 하자. 이 경우 잡담게시판화되는 것을 우려해서 그냥 링크만 올리게 강제하는 것을 생각할 수 있다. 하지만 링크를 올린다고해서 질이 높아지는 것은 아니다. 링크를 이용한 잡담도 가능하다. 결국 제대로 운영된다는 가정하에 운영원칙을 정하는 것이 옳다고 생각한다. 즉 이런 경우에 대해서는 `LINKONLY`가 아니라 `DISCUSSION_ALLOWED`가 합당하다고 생각한다.
 - 영문으로 정해야 하니 서비스 추가시 설명란을 “한글 제목: 설명”으로 분리해서 사용하도록 권하자.
@@ -14,16 +16,39 @@
 
 ### `/r/announcements`
 공지: 주디스 관리자로부터의 공지
+`TEXTONLY`
 
 ### `/r/askjudys`
 묻고답하기: 우주의 모든 지식
 `TEXTONLY`
 
-### `/r/blog`
-주디스블로그: 주디스 관리자의 폭넓은 이야기
+### `/r/television`
+티비: 티비 프로그램과 관련한 모든 것
+`TEXTONLY`
 
-블로그에 대한 링크를 올리는 것이라 우리가 당장 `announcements`이외에 유지해야할 지 의문. 결국 게시판 이름만 확보하기로 함.
+이건 양프가 의아할지도, 하지만 `funny`, `entertainment`가 있는 마당에, 그리고 티비를 소재로한 양질의 컨텐츠가 적은 마당에 여기는 대화를 위주로.
 
+### `/r/music`
+음악: 멋진 음악 공유해요
+`DISCUSSION_ALLOWED`
+
+음악은 책에 비해 인스턴스가 많아서 링크온리로 할까도 공유했지만 그래도 한번씩 텍스트 포스트에의한 메가쓰레드는 필요하다.
+
+### `/r/hobby`
+취미: 취미와 관련한 모든 것
+`DISCUSSION_ALLOWED`
+
+### `/r/society`
+사회: 사회 관련 소식, 그리고 세상사는 이야기
+`DISCUSSION_ALLOWED`
+
+세상사는 이야기 때문에 대화시도를 막지 않았다. 하지만 싸움나기 쉽상이라 LINKONLY가 나을지도. 그러나 이 경우 외연이 너무 좁아져서 추가 게시판이 필요할지 모른다.
+
+### `/r/sports`
+스포츠: 스포츠와 관련한 모든 것
+`DISCUSSION_ALLOWED`
+
+소식도 소식이지만 대화를 포기하는 것은 좋은 선택이 아닌 것 같다. 적어도 한국에서 스포츠는 양질의 컨텐츠도 적고 정보의 차원에서 공유할만한 것도 승패 이외에는 적다. 가령 김연아 경기 끝나면 애들하고 이야기하고 싶어진다. 그래서 LINKONLY가 아니다.
 
 ### `/r/books`
 책: 책과 관련한 모든 것
@@ -40,11 +65,7 @@
 
 중고나라 대체가 목표.
 
-~~개인정보 직접 올리기 금지. 오직 체계를 갖추고 중고거래하는 곳에 올린 글에 대한 링크만?~~
-
-~~사고파는 링크를 올리는 것 보다는 그것에 대한 메타, 즉 정보를 공유하는 것도 괜찮아 보인다. 할인이 시작되었다거나 좋은 물건이 나왔다거나. 그럼 쇼핑과 중복되네...~~
-
-https://www.reddit.com/r/Flipping/top/ 에서 말하길 This isn't a marketplace (/r/RedditBay) nor is it "look what i saw!" (/r/ThriftStoreHauls). 일단 Flipping와 ThriftStoreHauls를 비교해서 판단하자. 봐도 잘 모르겠다.
+https://www.reddit.com/r/Flipping/top/ 에서 말하길 This isn't a marketplace (/r/RedditBay) nor is it "look what i saw!" (/r/ThriftStoreHauls). 일단 Flipping와 ThriftStoreHauls를 참고하자.
 
 ### `/r/cars`
 자동차: 자동차와 관련한 모든 것
@@ -54,12 +75,52 @@ https://www.reddit.com/r/Flipping/top/ 에서 말하길 This isn't a marketplace
 
 특이하게도 https://www.reddit.com/r/cars/top/ 에서는 바로 링크 거는거 보다 한마디 코멘트하고 링크 거는 경향이 보인다. No direct image/imgur links. ALL SUBMISSIONS MUST BE GIVEN CONTEXTIN A SELF POST. 그래서 imgur로 링크 걸때 글을 포스트해서 건다.
 
+
+### `/r/movies`
+영화: 영화와 관련한 모든 것
+`DISCUSSION_ENCOURAGED`
+
+영화는 인스턴스가 적기 때문에 수준높은 대화를 장려해야 한다. 엔터테인먼트가 있기 때문에 텍스트온리도 가능하나 포스터나 트레일러 때문에 썸띵엘스.
+
+### `/r/hotdeal`
+할인정보: 쇼핑 정보를 나누어요
+`DISCUSSION_ENCOURAGED`
+
+뽐뿌를 목표로 한다. 멋진 상품 진열대를 피하려면 레딧처럼 텍스트 포스트 기반으로 가는 것이 나아보인다. 양프 반대로 `DISCUSSION_ENCOURAGED`로 변경.
+
+### `/r/stocks`
+주식: 주식과 관련한 모든 것
+`DISCUSSION_ENCOURAGED`
+
+### `/r/travel`
+여행: 여행과 관련한 모든 것
+`DISCUSSION_ENCOURAGED`
+
+### `/r/judysdev`
+주디스개발: 주디스 API와 소스코드
+`DISCUSSION_ENCOURAGED`
+
+by joybro
+
+### `/r/sceptics`
+스켑틱스: 미신과 주술에 맞서서!
+`DISCUSSION_ENCOURAGED`
+
+by 9beach
+
+
+### `/r/blog`
+주디스블로그: 주디스 관리자의 폭넓은 이야기
+`LINKONLY`
+
+블로그에 대한 링크를 올리는 것이라 우리가 당장 `announcements`이외에 유지해야할 지 의문. 결국 게시판 이름만 확보하기로 함.
+
 ### `/r/celebs`
 스타사진: 멋진 스타 사진은 모두 여기에
 `LINKONLY`
 
 ### `/r/entertainment`
-연예계: 연예계 소식 같이해요
+연예계: 연예계 소식 나누어요
 `LINKONLY`
 
 레딧은 리포팅 포스트를 허용하는데 우리는 걍 `LINKONLY`로 가자.
@@ -111,31 +172,11 @@ https://www.reddit.com/r/Flipping/top/ 에서 말하길 This isn't a marketplace
 - https://www.reddit.com/r/gaming
 
 ### `/r/gifs`
-움짤: 재미있는 움짤 같이 나누어요
+움짤: 재미있는 움짤 나누어요
 `LINKONLY`
 
-### `/r/hobby`
-취미: 취미와 관련한 모든 것
-`DISCUSSION_ALLOWED`
-
-### `/r/judys.io`
-
-### `/r/movies`
-영화: 영화와 관련한 모든 것
-`DISCUSSION_ENCOURAGED`
-
-영화는 인스턴스가 적기 때문에 수준높은 대화를 장려해야 한다. 엔터테인먼트가 있기 때문에 텍스트온리도 가능하나 포스터나 트레일러 때문에 썸띵엘스.
-
-### `/r/multihub`
-
-### `/r/music`
-음악: 멋진 음악 공유해요
-`DISCUSSION_ALLOWED`
-
-음악은 책에 비해 인스턴스가 많아서 링크온리로 할까도 공유했지만 그래도 한번씩 텍스트 포스트에의한 메가쓰레드는 필요하다.
-
 ### `/r/mystory`
-체험: 재미있는 체험사연을 같이해요
+체험: 재미있는 체험사연을 나누어요
 `LINKONLY`
 
 ### `/r/newboards`
@@ -149,7 +190,7 @@ https://www.reddit.com/r/Flipping/top/ 에서 말하길 This isn't a marketplace
 https://www.reddit.com/r/news
 
 ### `/r/pics`
-이미지: 같이 나누고 싶은 사진과 이미지
+이미지: 나누고 싶은 사진과 이미지
 `LINKONLY`
 
 ### `/r/politics`
@@ -158,41 +199,9 @@ https://www.reddit.com/r/news
 
 정치 포스트 수준 뻔하기 때문에 이건 LINKONLY
 
-### `/r/hotdeal`
-할인정보: 쇼핑 정보를 나누어요
-`DISCUSSION_ENCOURAGED`
-
-뽐뿌를 목표로 한다. 멋진 상품 진열대를 피하려면 레딧처럼 텍스트 포스트 기반으로 가는 것이 나아보인다. 양프 반대로 `DISCUSSION_ENCOURAGED`로 변경.
-
-### `/r/society`
-사회: 사회 관련 소식, 그리고 세상사는 이야기
-`DISCUSSION_ALLOWED`
-
-세상사는 이야기 때문에 대화시도를 막지 않았다. 하지만 싸움나기 쉽상이라 LINKONLY가 나을지도. 그러나 이 경우 외연이 너무 좁아져서 추가 게시판이 필요할지 모른다.
-
-### `/r/sports`
-스포츠: 스포츠와 관련한 모든 것
-`DISCUSSION_ALLOWED`
-
-소식도 소식이지만 대화를 포기하는 것은 좋은 선택이 아닌 것 같다. 적어도 한국에서 스포츠는 양질의 컨텐츠도 적고 정보의 차원에서 공유할만한 것도 승패 이외에는 적다. 가령 김연아 경기 끝나면 애들하고 이야기하고 싶어진다. 그래서 LINKONLY가 아니다.
-
-### `/r/stocks`
-주식: 주식과 관련한 모든 것
-`DISCUSSION_ENCOURAGED`
-
 ### `/r/technology`
 과학기술: 과학기술 관련 소식을 나누어요
 `LINKONLY`
-
-### `/r/television`
-티비: 티비 프로그램과 관련한 모든 것
-`TEXTONLY`
-
-이건 양프가 의아할지도, 하지만 `funny`, `entertainment`가 있는 마당에, 그리고 티비를 소재로한 양질의 컨텐츠가 적은 마당에 여기는 대화를 위주로.
-
-### `/r/travel`
-여행: 여행과 관련한 모든 것
-`DISCUSSION_ENCOURAGED`
 
 ### `/r/videos`
 동영상: 재미있는 동영상을 나누어요
@@ -206,14 +215,12 @@ https://www.reddit.com/r/news
 뭐이런: 욕나오는 상황을 모아보아요
 `LINKONLY`
 
-## joybro
-### `/r/judysdev`
 ### `/r/catpics`
 고양이사진: 예쁜 고양이 사진은 모두 여기에
 `LINKONLY`
 
-## 9beach
+by joybro
 
-### `/r/sceptics`
-스켑틱스: 미신과 주술에 맞서서!
-`DISCUSSION_ENCOURAGED`
+### `/r/multihub`
+게시판모음공유: 게시판 모음을 나누어요
+`LINKONLY`
