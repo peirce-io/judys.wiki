@@ -96,17 +96,28 @@ https://www.reddit.com/r/Flipping/top/ 에서 말하길 This isn't a marketplace
 여행: 여행과 관련한 모든 것
 `DISCUSSION_ENCOURAGED`
 
+### `/r/gadgets`
+가젯: 가젯과 관련한 모든 것
+`DISCUSSION_ENCOURAGED`
+
+레딧에서는 이것도 `car`처럼 바로 이미지, 비디오에 바로 링크하지말고 텍스트포스트를 통해 대화시작점을 제시하라고 권한다.
+
+- https://www.reddit.com/r/gadgets
+- No direct image or video links. If you wish to submit an image or video, do so in a selfpost and include a conversation starter.
+
 ### `/r/judysdev`
 주디스개발: 주디스 API와 소스코드
 `DISCUSSION_ENCOURAGED`
 
-by joybro
+### `/r/gaming`
+게임: 게임과 관련한 모든 것
+`DISCUSSION_ENCOURAGED `
 
-### `/r/sceptics`
-스켑틱스: 미신과 주술에 맞서서!
-`DISCUSSION_ENCOURAGED`
+~~역시 이것도 소식 이외에 다양하게 올리는 것을 허용하지만 대신 링크만. 하지만 선택이 맞는지 자신은 없다.~~
 
-by 9beach
+게임잡담허용이 좋은 듯.
+
+- https://www.reddit.com/r/gaming
 
 
 ### `/r/blog`
@@ -154,23 +165,6 @@ by 9beach
 
 레딧은 유러러스 링크와 코미칼 텍스트를 같이 지원한다. 우리도 그럴까 생각했지만 일단은 링크만 공유하기로 하고 차후에 다시 고민해보자.
 
-### `/r/gadgets`
-가젯: 가젯과 관련한 모든 것
-`LINKONLY`
-
-레딧에서는 이것도 `car`처럼 바로 이미지, 비디오에 바로 링크하지말고 텍스트포스트를 통해 대화시작점을 제시하라고 권한다. 우리는 소식이 아닌 사용기등도 허용하되 링크만 올리자. 자신없어서 재검필요.
-
-- https://www.reddit.com/r/gadgets
-- No direct image or video links. If you wish to submit an image or video, do so in a selfpost and include a conversation starter.
-
-### `/r/gaming`
-게임: 게임과 관련한 모든 것
-`LINKONLY`
-
-역시 이것도 소식 이외에 다양하게 올리는 것을 허용하지만 대신 링크만. 하지만 선택이 맞는지 자신은 없다.
-
-- https://www.reddit.com/r/gaming
-
 ### `/r/gifs`
 움짤: 재미있는 움짤 나누어요
 `LINKONLY`
@@ -214,12 +208,6 @@ https://www.reddit.com/r/news
 ### `/r/wtf`
 뭐이런: 욕나오는 상황을 모아보아요
 `LINKONLY`
-
-### `/r/catpics`
-고양이사진: 예쁜 고양이 사진은 모두 여기에
-`LINKONLY`
-
-by joybro
 
 ### `/r/multihub`
 게시판모음공유: 게시판 모음을 나누어요
