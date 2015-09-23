@@ -22,12 +22,6 @@
 묻고답하기: 우주의 모든 지식
 `TEXTONLY`
 
-### `/r/television`
-티비: 티비 프로그램과 관련한 모든 것
-`TEXTONLY`
-
-이건 양프가 의아할지도, 하지만 `funny`, `entertainment`가 있는 마당에, 그리고 티비를 소재로한 양질의 컨텐츠가 적은 마당에 여기는 대화를 위주로.
-
 ### `/r/music`
 음악: 멋진 음악 공유해요
 `DISCUSSION_ALLOWED`
